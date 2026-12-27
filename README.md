@@ -1578,6 +1578,5 @@ Báo cáo hiện hành: `reports/rc1082_source_close/acceptance.json`, `reports/
 [Phạm vi, giới hạn, hướng dẫn và nghiệm thu](docs/RC1086_MULTI_EVIDENCE_VI.md).
 Báo cáo mới: `reports/rc1086_source_gate/acceptance.json`, `reports/rc1086_target_attempt/acceptance.json`.
 Chưa chứng nhận production; không phải gói Portable Offline hoàn chỉnh.
-"# https-github.com-Longtran216-vnvoice" 
-"# TLVNVOICE" 
+"# VnvoiceLT" 
 "# VnvoiceLT" 
